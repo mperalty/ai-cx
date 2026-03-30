@@ -1,0 +1,186 @@
+/**
+ * AI Context Registry - Admin Styles
+ *
+ * WordPress-native styling with minimal custom additions.
+ */
+
+/* Muted placeholder text */
+.aicx-muted {
+	color: #999;
+}
+
+/* Facet badges */
+.aicx-badge {
+	display: inline-block;
+	padding: 2px 6px;
+	margin: 1px 2px;
+	background: #f0f0f1;
+	border: 1px solid #dcdcde;
+	border-radius: 3px;
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+/* Usefulness score color coding */
+.aicx-score {
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+
+.aicx-score--high {
+	color: #00a32a;
+}
+
+.aicx-score--medium {
+	color: #dba617;
+}
+
+.aicx-score--low {
+	color: #d63638;
+}
+
+/* Status labels */
+.aicx-status {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+.aicx-status--active {
+	background: #edfaef;
+	color: #00a32a;
+}
+
+.aicx-status--needs_review {
+	background: #fcf0e3;
+	color: #9d6a00;
+}
+
+.aicx-status--archived {
+	background: #f0f0f1;
+	color: #646970;
+}
+
+/* Empty state styling */
+.wp-list-table .no-items p {
+	margin: 0.5em 0;
+}
+
+/* Keep dropdown filters compact */
+.tablenav .actions select {
+	max-width: 160px;
+}
+
+/* =========================================================================
+   Add/Edit form styles
+   ========================================================================= */
+
+/* Title field */
+#titlediv {
+	margin-bottom: 16px;
+}
+
+#titlediv input#title {
+	font-size: 1.4em;
+	padding: 6px 10px;
+}
+
+/* Content section */
+.aicx-content-section {
+	margin-top: 16px;
+}
+
+.aicx-field-group {
+	margin-bottom: 14px;
+}
+
+.aicx-field-group label strong {
+	font-size: 13px;
+}
+
+.aicx-field-group .required {
+	color: #d63638;
+}
+
+.aicx-field-group .description {
+	margin: 2px 0 6px;
+	font-style: italic;
+}
+
+.aicx-field-group textarea {
+	font-family: Consolas, Monaco, monospace;
+	font-size: 13px;
+}
+
+/* Token count below textareas */
+.aicx-token-count {
+	margin: 4px 0 0;
+	color: #646970;
+	font-size: 12px;
+}
+
+.aicx-token-value {
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+
+/* Sidebar postboxes */
+#postbox-container-1 .postbox {
+	margin-bottom: 16px;
+}
+
+#postbox-container-1 .inside .aicx-field-group {
+	margin-bottom: 10px;
+}
+
+#postbox-container-1 .inside select {
+	width: 100%;
+}
+
+/* Token estimate sidebar table */
+.aicx-token-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.aicx-token-table td {
+	padding: 4px 0;
+}
+
+.aicx-token-table td:last-child {
+	text-align: right;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+
+/* Read-only details table */
+.aicx-details-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 12px;
+}
+
+.aicx-details-table td {
+	padding: 3px 0;
+	vertical-align: top;
+	word-break: break-all;
+}
+
+.aicx-details-table code {
+	font-size: 11px;
+	background: none;
+	padding: 0;
+}
+
+/* Delete button */
+.aicx-delete-button {
+	color: #d63638 !important;
+	border-color: #d63638 !important;
+}
+
+.aicx-delete-button:hover {
+	background: #d63638 !important;
+	color: #fff !important;
+}
